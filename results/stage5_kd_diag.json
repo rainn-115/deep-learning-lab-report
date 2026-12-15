@@ -1,0 +1,105 @@
+{
+  "patient_teacher": {
+    "id": "Patient-Teacher (25ep)",
+    "params": 421642,
+    "time_sec": 55.77,
+    "Clean": 99.17,
+    "RotShift": 97.46,
+    "Noise": 98.3,
+    "Occlusion": 96.08,
+    "Combined": 96.27,
+    "Perturbed_Avg": 97.03
+  },
+  "patient_25ep": [
+    {
+      "arch": "Compact-GAP",
+      "method": "No-KD (25ep)",
+      "time_sec": 56.49,
+      "Clean": 99.12,
+      "RotShift": 97.81,
+      "Noise": 97.91,
+      "Occlusion": 95.44,
+      "Combined": 95.26,
+      "Perturbed_Avg": 96.6
+    },
+    {
+      "arch": "Compact-GAP",
+      "method": "+KD (25ep)",
+      "time_sec": 60.4,
+      "Clean": 99.11,
+      "RotShift": 97.68,
+      "Noise": 97.92,
+      "Occlusion": 94.89,
+      "Combined": 95.25,
+      "Perturbed_Avg": 96.44
+    },
+    {
+      "arch": "Micro-DSConv",
+      "method": "No-KD (25ep)",
+      "time_sec": 59.32,
+      "Clean": 98.67,
+      "RotShift": 96.46,
+      "Noise": 96.96,
+      "Occlusion": 92.12,
+      "Combined": 92.21,
+      "Perturbed_Avg": 94.44
+    },
+    {
+      "arch": "Micro-DSConv",
+      "method": "+KD (25ep)",
+      "time_sec": 60.44,
+      "Clean": 98.77,
+      "RotShift": 96.3,
+      "Noise": 97.13,
+      "Occlusion": 91.53,
+      "Combined": 92.66,
+      "Perturbed_Avg": 94.41
+    }
+  ],
+  "lowdata_5pct": [
+    {
+      "arch": "Compact-GAP",
+      "method": "No-KD (5% data)",
+      "time_sec": 3.92,
+      "Clean": 96.61,
+      "RotShift": 90.07,
+      "Noise": 91.29,
+      "Occlusion": 82.63,
+      "Combined": 80.98,
+      "Perturbed_Avg": 86.24
+    },
+    {
+      "arch": "Compact-GAP",
+      "method": "+KD (5% data)",
+      "time_sec": 4.15,
+      "Clean": 95.59,
+      "RotShift": 87.35,
+      "Noise": 88.38,
+      "Occlusion": 80.23,
+      "Combined": 77.26,
+      "Perturbed_Avg": 83.3
+    },
+    {
+      "arch": "Micro-DSConv",
+      "method": "No-KD (5% data)",
+      "time_sec": 3.97,
+      "Clean": 95.55,
+      "RotShift": 86.78,
+      "Noise": 90.25,
+      "Occlusion": 76.95,
+      "Combined": 77.31,
+      "Perturbed_Avg": 82.82
+    },
+    {
+      "arch": "Micro-DSConv",
+      "method": "+KD (5% data)",
+      "time_sec": 4.07,
+      "Clean": 95.19,
+      "RotShift": 86.31,
+      "Noise": 90.4,
+      "Occlusion": 77.37,
+      "Combined": 77.27,
+      "Perturbed_Avg": 82.84
+    }
+  ]
+}

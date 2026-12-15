@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Data & Checkpoints (avoid pushing large files to GitHub)
+data/
+datasets/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+
+# OS & Editors
+.DS_Store
+.vscode/
+.idea/
+~$*.docx
+
+# Local course templates, generated reports, logs & secrets
+templates/
+report/
+src/build_report_docx.py
+*.log
+.env
+.env.*
+*.pem
+*.key
